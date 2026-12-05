@@ -1,0 +1,272 @@
+{
+  "model": "lightgbm",
+  "features": [
+    "Location",
+    "WindGustDir",
+    "WindDir9am",
+    "WindDir3pm",
+    "RainToday",
+    "MinTemp",
+    "MaxTemp",
+    "Rainfall",
+    "Evaporation",
+    "Sunshine",
+    "WindGustSpeed",
+    "WindSpeed9am",
+    "WindSpeed3pm",
+    "Humidity9am",
+    "Humidity3pm",
+    "Pressure9am",
+    "Pressure3pm",
+    "Cloud9am",
+    "Cloud3pm",
+    "Temp9am",
+    "Temp3pm",
+    "Month"
+  ],
+  "categorical": {
+    "Location": [
+      "Adelaide",
+      "Albany",
+      "Albury",
+      "AliceSprings",
+      "BadgerysCreek",
+      "Ballarat",
+      "Bendigo",
+      "Brisbane",
+      "Cairns",
+      "Canberra",
+      "Cobar",
+      "CoffsHarbour",
+      "Dartmoor",
+      "Darwin",
+      "GoldCoast",
+      "Hobart",
+      "Katherine",
+      "Launceston",
+      "Melbourne",
+      "MelbourneAirport",
+      "Mildura",
+      "Moree",
+      "MountGambier",
+      "MountGinini",
+      "Newcastle",
+      "Nhil",
+      "NorahHead",
+      "NorfolkIsland",
+      "Nuriootpa",
+      "PearceRAAF",
+      "Penrith",
+      "Perth",
+      "PerthAirport",
+      "Portland",
+      "Richmond",
+      "Sale",
+      "SalmonGums",
+      "Sydney",
+      "SydneyAirport",
+      "Townsville",
+      "Tuggeranong",
+      "Uluru",
+      "WaggaWagga",
+      "Walpole",
+      "Watsonia",
+      "Williamtown",
+      "Witchcliffe",
+      "Wollongong",
+      "Woomera"
+    ],
+    "WindGustDir": [
+      "E",
+      "ENE",
+      "ESE",
+      "N",
+      "NE",
+      "NNE",
+      "NNW",
+      "NW",
+      "S",
+      "SE",
+      "SSE",
+      "SSW",
+      "SW",
+      "W",
+      "WNW",
+      "WSW",
+      NaN
+    ],
+    "WindDir9am": [
+      "E",
+      "ENE",
+      "ESE",
+      "N",
+      "NE",
+      "NNE",
+      "NNW",
+      "NW",
+      "S",
+      "SE",
+      "SSE",
+      "SSW",
+      "SW",
+      "W",
+      "WNW",
+      "WSW",
+      NaN
+    ],
+    "WindDir3pm": [
+      "E",
+      "ENE",
+      "ESE",
+      "N",
+      "NE",
+      "NNE",
+      "NNW",
+      "NW",
+      "S",
+      "SE",
+      "SSE",
+      "SSW",
+      "SW",
+      "W",
+      "WNW",
+      "WSW",
+      NaN
+    ],
+    "RainToday": [
+      "No",
+      "Yes",
+      NaN
+    ]
+  },
+  "numeric": {
+    "MinTemp": {
+      "min": -8.5,
+      "max": 33.9,
+      "median": 12.0,
+      "missing_share": 0.0042
+    },
+    "MaxTemp": {
+      "min": -4.1,
+      "max": 48.1,
+      "median": 22.6,
+      "missing_share": 0.0021
+    },
+    "Rainfall": {
+      "min": 0.0,
+      "max": 371.0,
+      "median": 0.0,
+      "missing_share": 0.0097
+    },
+    "Evaporation": {
+      "min": 0.0,
+      "max": 82.4,
+      "median": 4.6,
+      "missing_share": 0.4011
+    },
+    "Sunshine": {
+      "min": 0.0,
+      "max": 14.5,
+      "median": 8.5,
+      "missing_share": 0.4411
+    },
+    "WindGustSpeed": {
+      "min": 6.0,
+      "max": 135.0,
+      "median": 39.0,
+      "missing_share": 0.0663
+    },
+    "WindSpeed9am": {
+      "min": 0.0,
+      "max": 87.0,
+      "median": 13.0,
+      "missing_share": 0.0101
+    },
+    "WindSpeed3pm": {
+      "min": 0.0,
+      "max": 87.0,
+      "median": 19.0,
+      "missing_share": 0.0152
+    },
+    "Humidity9am": {
+      "min": 0.0,
+      "max": 100.0,
+      "median": 70.0,
+      "missing_share": 0.0123
+    },
+    "Humidity3pm": {
+      "min": 0.0,
+      "max": 100.0,
+      "median": 52.0,
+      "missing_share": 0.0193
+    },
+    "Pressure9am": {
+      "min": 980.5,
+      "max": 1041.0,
+      "median": 1017.7,
+      "missing_share": 0.098
+    },
+    "Pressure3pm": {
+      "min": 979.0,
+      "max": 1039.6,
+      "median": 1015.3,
+      "missing_share": 0.0977
+    },
+    "Cloud9am": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 5.0,
+      "missing_share": 0.3671
+    },
+    "Cloud3pm": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 5.0,
+      "missing_share": 0.3837
+    },
+    "Temp9am": {
+      "min": -7.0,
+      "max": 40.2,
+      "median": 16.7,
+      "missing_share": 0.0068
+    },
+    "Temp3pm": {
+      "min": -5.1,
+      "max": 46.1,
+      "median": 21.1,
+      "missing_share": 0.0135
+    }
+  },
+  "threshold": 0.3072572312296435,
+  "base_rate": 0.2231,
+  "output_scale": "log-odds (raw model score)",
+  "lime": {
+    "kernel_width": 1.5,
+    "num_samples": 15000,
+    "seed": 0,
+    "mode": "regression on log-odds, quartile bins plus a 'not recorded' bin"
+  },
+  "fitted_on": {
+    "from": "2007-11-01",
+    "to": "2016-06-30",
+    "rows": 124907
+  },
+  "test_metrics": {
+    "roc_auc": 0.8934311728942731,
+    "pr_auc": 0.7595494681004843,
+    "log_loss": 0.32771813994614657,
+    "brier": 0.10190591517372674,
+    "accuracy": 0.8565891472868217,
+    "precision": 0.7468477206595538,
+    "recall": 0.5766350474288567,
+    "f1": 0.6507958867446119
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}
