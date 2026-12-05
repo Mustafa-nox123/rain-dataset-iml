@@ -6,3 +6,5 @@
 {'kernel_width': 1.5, 'num_samples': 15000, 'r2': 0.2176, 'abs_surrogate_error': 0.5964, 'top3_agreement_with_shap': 0.6778, 'seed_weight_correlation': 0.9783, 'seed_top3_overlap': 0.8778}
 {'kernel_width': 2.0, 'num_samples': 5000, 'r2': 0.2137, 'abs_surrogate_error': 0.7733, 'top3_agreement_with_shap': 0.6667, 'seed_weight_correlation': 0.9358, 'seed_top3_overlap': 0.7444}
 {'kernel_width': 2.0, 'num_samples': 15000, 'r2': 0.2065, 'abs_surrogate_error': 0.7665, 'top3_agreement_with_shap': 0.6778, 'seed_weight_correlation': 0.9795, 'seed_top3_overlap': 0.8444}
+{'kernel_width': 3.52, 'num_samples': 5000, 'r2': 0.2045, 'abs_surrogate_error': 0.9073, 'top3_agreement_with_shap': 0.6556, 'seed_weight_correlation': 0.9316, 'seed_top3_overlap': 0.7333}
+{'kernel_width': 3.52, 'num_samples': 15000, 'r2': 0.198, 'abs_surrogate_error': 0.8309, 'top3_agreement_with_shap': 0.6889, 'seed_weight_correlation': 0.9801, 'seed_top3_overlap': 0.8556}

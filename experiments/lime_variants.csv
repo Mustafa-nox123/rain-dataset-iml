@@ -1,0 +1,5 @@
+variant,r2_mean,r2_min,r2_max,top3_agreement_with_shap
+"quartile bins, log-odds (used)",0.2331,0.0484,0.4759,0.6833
+"quartile bins, probability",0.1958,0.034,0.4795,0.7
+"continuous, log-odds",0.8105,0.8034,0.8194,0.5667
+"continuous, probability",0.6965,0.6754,0.7197,0.5333
