@@ -55,13 +55,30 @@ The notebooks need the extra packages in `requirements-dev.txt`.
 
 Details and discussion are in `notebooks/02_modelling.ipynb`.
 
+## Explanations
+
+Both methods explain the same model output, the log-odds of rain, with one value per original input feature.
+
+    python src/build_explainers.py         # save the LIME and SHAP explainers and meta.json
+    python src/evaluate_explanations.py    # evaluate on 50 random test observations
+
+| Measure (50 test observations) | Mean | Median |
+|---|---|---|
+| LIME local fidelity (weighted R2) | 0.226 | 0.209 |
+| SHAP absolute reconstruction error | < 1e-13 | < 1e-13 |
+| Top-3 feature agreement | 0.720 | 0.667 |
+| Directional agreement on shared top-3 features | 1.000 | 1.000 |
+
+LIME's settings were chosen on validation-year rows (`src/tune_lime.py`, `src/compare_lime_variants.py`).
+Case studies and the seed-stability check are in `notebooks/03_explanations.ipynb`.
+
 ## Layout
 
     data/raw/      raw dataset
-    src/           data loading, preprocessing and training code
-    notebooks/     01 EDA, 02 model experiments
-    experiments/   hyperparameter search records and test results
-    artifacts/     saved models
+    src/           data loading, preprocessing, training and explanation code
+    notebooks/     01 EDA, 02 model experiments, 03 explanation evaluation
+    experiments/   tuning records, test results, explanation evaluation records
+    artifacts/     saved model, explainers and input metadata
     app/           Streamlit application (to come)
 
-The explanation pipeline, the app and the deployed link will be added as the project progresses.
+The app and the deployed link will be added as the project progresses.
