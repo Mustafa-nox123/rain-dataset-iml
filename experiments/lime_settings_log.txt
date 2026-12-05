@@ -1,0 +1,8 @@
+{'kernel_width': 1.0, 'num_samples': 5000, 'r2': 0.3592, 'abs_surrogate_error': 0.1422, 'top3_agreement_with_shap': 0.6333, 'seed_weight_correlation': 0.9312, 'seed_top3_overlap': 0.7222}
+{'kernel_width': 1.0, 'num_samples': 15000, 'r2': 0.3152, 'abs_surrogate_error': 0.1548, 'top3_agreement_with_shap': 0.6333, 'seed_weight_correlation': 0.979, 'seed_top3_overlap': 0.8444}
+{'kernel_width': 1.25, 'num_samples': 5000, 'r2': 0.2588, 'abs_surrogate_error': 0.2497, 'top3_agreement_with_shap': 0.6333, 'seed_weight_correlation': 0.9414, 'seed_top3_overlap': 0.7444}
+{'kernel_width': 1.25, 'num_samples': 15000, 'r2': 0.2351, 'abs_surrogate_error': 0.3564, 'top3_agreement_with_shap': 0.6889, 'seed_weight_correlation': 0.9789, 'seed_top3_overlap': 0.8667}
+{'kernel_width': 1.5, 'num_samples': 5000, 'r2': 0.2286, 'abs_surrogate_error': 0.4845, 'top3_agreement_with_shap': 0.6778, 'seed_weight_correlation': 0.9398, 'seed_top3_overlap': 0.7444}
+{'kernel_width': 1.5, 'num_samples': 15000, 'r2': 0.2176, 'abs_surrogate_error': 0.5964, 'top3_agreement_with_shap': 0.6778, 'seed_weight_correlation': 0.9783, 'seed_top3_overlap': 0.8778}
+{'kernel_width': 2.0, 'num_samples': 5000, 'r2': 0.2137, 'abs_surrogate_error': 0.7733, 'top3_agreement_with_shap': 0.6667, 'seed_weight_correlation': 0.9358, 'seed_top3_overlap': 0.7444}
+{'kernel_width': 2.0, 'num_samples': 15000, 'r2': 0.2065, 'abs_surrogate_error': 0.7665, 'top3_agreement_with_shap': 0.6778, 'seed_weight_correlation': 0.9795, 'seed_top3_overlap': 0.8444}
