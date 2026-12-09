@@ -79,6 +79,15 @@ Case studies and the seed-stability check are in `notebooks/03_explanations.ipyn
     notebooks/     01 EDA, 02 model experiments, 03 explanation evaluation
     experiments/   tuning records, test results, explanation evaluation records
     artifacts/     saved model, explainers and input metadata
-    app/           Streamlit application (to come)
+    app/           Streamlit application
 
-The app and the deployed link will be added as the project progresses.
+**Live app:** https://rain-dataset-iml.streamlit.app
+
+## Run the app
+
+The app loads the saved model and explainers from `artifacts/` and never retrains.
+
+    pip install -r requirements.txt
+    streamlit run app/streamlit_app.py
+
+Deployed on Streamlit Community Cloud from `app/streamlit_app.py` (Python 3.13).
